@@ -64,7 +64,7 @@ async function handleFile(file) {
     }
 
     await applyTexture(url);
-    updateStatus('¡Imagen aplicada con éxito! El modelo ahora respeta la relación de aspecto.');
+    updateStatus('¡Imagen aplicada con éxito!');
   } catch (error) {
     console.error(error);
     updateStatus('Error al procesar la imagen.', 'error');

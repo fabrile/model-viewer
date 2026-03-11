@@ -158,6 +158,42 @@ model-viewer {
   transform: translateX(-50%) scale(1.05);
 }
 
+#ar-icon {
+  width: 20px;
+  height: 20px;
+}
+
+#ar-prompt {
+  position: absolute;
+  left: 50%;
+  bottom: 100px;
+  transform: translateX(-50%);
+  display: none;
+  pointer-events: none;
+}
+
+model-viewer[ar-status="session-started"] > #ar-prompt {
+  display: block;
+}
+
+#ar-prompt img {
+  width: 100px;
+  height: auto;
+  animation: moveHand 3s ease-in-out infinite;
+}
+
+@keyframes moveHand {
+  0% {
+    transform: translateX(-30px);
+  }
+  50% {
+    transform: translateX(30px);
+  }
+  100% {
+    transform: translateX(-30px);
+  }
+}
+
 .progress-bar {
   position: absolute;
   top: 0;

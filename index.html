@@ -33,6 +33,7 @@
             ar
             ar-modes="webxr scene-viewer quick-look"
             ar-placement="wall"
+            xr-environment
             camera-controls
             tone-mapping="neutral"
             shadow-intensity="1"
@@ -45,8 +46,13 @@
             </div>
 
             <button slot="ar-button" id="ar-button">
-              Visualizar en Realidad Aumentada
+                <img src="ar_icon.png" alt="AR Icon" id="ar-icon">
+                Visualizar en Realidad Aumentada
             </button>
+
+            <div id="ar-prompt">
+                <img src="ar_hand_prompt.png" alt="Move device prompt">
+            </div>
           </model-viewer>
         </div>
 
@@ -57,6 +63,7 @@
               <span class="icon">🖼️</span>
               <h3>Sube tu fotografía</h3>
               <p>Arrastra tu imagen aquí o haz clic para buscar</p>
+              <p>El sitio no guarda las imagenes</p>
             </div>
           </div>
           <div class="status-box" id="status-box">
